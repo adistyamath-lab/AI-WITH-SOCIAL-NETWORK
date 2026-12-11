@@ -38,9 +38,9 @@ streamlit run app.py       # demo
 
 ## Hasil
 Model,Accuracy,Macro F1
-Naive Bayes,0.556,0.614
-Logistic Regression,0.704,0.733
-SVM,0.667,0.69
+Naive Bayes,0.519,0.513
+Logistic Regression,0.667,0.646
+SVM,0.667,0.646
 ![Confusion Matrix](results/confusion_matrix.png)
 
 ## Etika
