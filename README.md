@@ -9,7 +9,8 @@ menggunakan TF-IDF dengan Naive Bayes, Logistic Regression, dan SVM.
 ## Cara Menjalankan
 ```bash
 git clone : https://github.com/adistyamath-lab/AI-WITH-SOCIAL-NETWORK.git
-cd deteksi-emosi-terbaru.zip
+cd AI-IN-SOCIAL-NETWORK
+
 python -m venv venv
 venv\Scripts\activate        
 python -m pip install -r requirements.txt          
