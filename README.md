@@ -6,9 +6,23 @@ Proyek UAS Pengantar Kecerdasan Buatan (tema: AI di social network).
 Klasifikasi emosi (angry, fear, happy, love, sad) dari teks komentar
 menggunakan TF-IDF dengan Naive Bayes, Logistic Regression, dan SVM.
 
+## Struktur Repository
+AI-WITH-SOCIAL-NETWORK/
+├── data/
+│   └── deteksi emosi.csv
+├── models/
+│   └── (file model terbaru Anda)
+├── src/
+│   ├── predict.py
+│   ├── preprocess.py
+│   └── train.py
+├── app.py
+├── README.md
+└── requirements.txt
+
 ## Cara Menjalankan
 ```bash
-git clone : https://github.com/adistyamath-lab/AI-WITH-SOCIAL-NETWORK.git
+git clone https://github.com/adistyamath-lab/AI-WITH-SOCIAL-NETWORK.git
 cd AI-WITH-SOCIAL-NETWORK
 
 python -m venv venv
